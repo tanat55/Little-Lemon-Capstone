@@ -1,0 +1,4 @@
+API Endpoints for testing:
+- Menu: /api/menu/
+- Booking: /api/booking/
+- Auth: /auth/users/
